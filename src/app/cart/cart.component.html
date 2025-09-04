@@ -1,0 +1,11 @@
+<div class="outer-container">
+  <h1>This is the cart!</h1>
+  <div class="inner-container">
+    <span>
+      Insert Item:
+      <input type="text" [(ngModel)]="cartInput" />
+    </span>
+    <button (click)="onButtonClick()">Add Item</button>
+  </div>
+  <h2>Cart items: {{ items }}</h2>
+</div>

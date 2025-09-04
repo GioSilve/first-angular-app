@@ -1,5 +1,6 @@
 <h1>Welcome to {{ title }}!</h1>
 <p>First text!</p>
-<app-user></app-user>
+<app-user [name]="rootName" (nameChanged)="onNameChanged($event)"></app-user>
 <app-dashboard></app-dashboard>
+<app-cart [items]="rootItems" (addedItem)="onAddedItem($event)"></app-cart>
 <router-outlet></router-outlet>
