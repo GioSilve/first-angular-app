@@ -1,0 +1,12 @@
+<div class="dashboard-container">
+  <h1>This is the {{ title }}!</h1>
+  <div class="status-container">
+    <span>
+      Insert loading text:
+      <input type="text" [(ngModel)]="loadState" />
+    </span>
+    <button (click)="onButtonClick()">Finish loading</button>
+  </div>
+  <!-- <h2>Status: {{ loadState }}</h2> -->
+  <h2 [textContent]="'Status: ' + loadState"></h2>
+</div>

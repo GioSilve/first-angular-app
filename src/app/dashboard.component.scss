@@ -1,0 +1,32 @@
+.dashboard-container {
+  font-family: "Segoe UI", sans-serif;
+  border: 2px solid black;
+  border-radius: 10px;
+  padding: 20px;
+  margin: 20px;
+}
+
+.status-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+}
+
+h1,
+h2 {
+  text-align: center;
+}
+
+button {
+  padding: 10px;
+  background-color: lightblue;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+button:hover {
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+button:active {
+  background-color: lightskyblue;
+}
