@@ -7,5 +7,19 @@
     </span>
     <button (click)="onButtonClick()">Add Item</button>
   </div>
-  <h2>Cart items: {{ items }}</h2>
+  <h2 *ngIf="items.length === 0">Please insert an item!</h2>
+  <div *ngIf="items.length > 0">
+    <h2>Cart items:</h2>
+    <ul class="list-group">
+      <li
+        class="list-group-item"
+        *ngFor="let item of items; let i = index"
+        [ngStyle]="{
+          'background-color': i % 2 === 0 ? 'lightgreen' : 'lightblue'
+        }"
+      >
+        {{ item }}
+      </li>
+    </ul>
+  </div>
 </div>

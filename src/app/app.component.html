@@ -3,4 +3,12 @@
 <app-user [name]="rootName" (nameChanged)="onNameChanged($event)"></app-user>
 <app-dashboard></app-dashboard>
 <app-cart [items]="rootItems" (addedItem)="onAddedItem($event)"></app-cart>
+<button
+  (click)="onRandomButtonClick()"
+  class="btn m-3"
+  [ngClass]="{ 'btn-primary': number <= 50, 'btn-danger': number > 50 }"
+>
+  Generate
+</button>
+<span>{{ number }}</span>
 <router-outlet></router-outlet>

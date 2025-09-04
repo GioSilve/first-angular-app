@@ -1,4 +1,5 @@
 import { Component } from '@angular/core';
+import { random } from 'lodash';
 
 @Component({
   selector: 'app-root',
@@ -8,7 +9,8 @@ import { Component } from '@angular/core';
 export class AppComponent {
   title = 'first-angular-app';
   rootName = 'Gio';
-  rootItems = ['Apples', 'Bananas', 'Cherries'];
+  rootItems: string[] = [];
+  number = 0;
 
   onNameChanged(newName: string) {
     this.rootName = newName;
@@ -17,5 +19,9 @@ export class AppComponent {
   onAddedItem(newItem: string) {
     this.rootItems = [...this.rootItems, newItem];
     console.log(this.rootItems);
+  }
+
+  onRandomButtonClick() {
+    this.number = random(1, 100);
   }
 }
